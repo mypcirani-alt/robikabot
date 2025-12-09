@@ -1,0 +1,24 @@
+{
+  "payments": [
+    {
+      "deal_id": 1,
+      "listing_id": 1,
+      "buyer_id": "b0IndvU0Mv300e83f5238dd8f1131b4c",
+      "amount": 545000,
+      "commission": 45000,
+      "payment_code": "RF-1765225808-1",
+      "receipt_file_id": "ZALtFSmq00391596160691495165292300917122025120900",
+      "status": "approved",
+      "created_at": "2025-12-08T20:30:08.172004+00:00",
+      "paid_at": "2025-12-08T20:30:22.810350+00:00",
+      "approved_at": "2025-12-08T20:31:04.238956+00:00"
+    }
+  ],
+  "approvals": [
+    {
+      "deal_id": 1,
+      "admin": "local",
+      "time": "2025-12-08T20:31:04.238986+00:00"
+    }
+  ]
+}
